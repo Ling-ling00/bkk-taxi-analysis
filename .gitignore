@@ -2,7 +2,6 @@
 cctv_images/
 cctv_images.zip
 labels/
-cctv_info.csv
 
 # Model weights and YOLO training outputs
 *.pt

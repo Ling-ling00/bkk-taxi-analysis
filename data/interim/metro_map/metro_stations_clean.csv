@@ -1,0 +1,180 @@
+﻿station_id,station_name,lat,lon,line_ids,line_codes,line_names,n_lines,is_interchange
+khu-khot,คูคต,13.93237,100.64652,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+yaek-kor-por-aor,แยก คปอ.,13.92501,100.62584,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+royal-thai-air-force-museum,พิพิธภัณฑ์กองทัพอากาศ,13.91797,100.62169,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+bhumibol-adulyadej-hospital,โรงพยาบาลภูมิพลอดุลยเดช,13.91071,100.6174,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+saphan-mai,สะพานใหม่,13.89661,100.60908,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+sai-yud,สายหยุด,13.88845,100.60427,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+phahon-yothin-59,พหลโยธิน 59,13.88245,100.60073,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+wat-phra-sri-mahathat,วัดพระศรีมหาธาตุ,13.87484,100.59696,bts-sukhumvit-line|mrt-pink-line,S|PK,BTS สายสุขุมวิท|MRT สายสีชมพู,2,True
+11th-infantry-regiment,กรมทหารราบที่ 11,13.86758,100.59197,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+bang-bua,บางบัว,13.85605,100.58518,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+royal-forest-department,กรมป่าไม้,13.85033,100.58182,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+kasetsart-university,มหาวิทยาลัยเกษตรศาสตร์,13.84231,100.5771,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+sena-nikhom,เสนานิคม,13.83641,100.57363,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+ratchayothin,รัชโยธิน,13.82975,100.56972,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+phahon-yothin-24,พหลโยธิน 24,13.82412,100.56643,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+ha-yaek-lat-phrao,ห้าแยกลาดพร้าว,13.81668,100.56204,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+mo-chit,หมอชิต,13.8026,100.55379,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+saphan-khwai,สะพานควาย,13.79383,100.54971,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+sena-ruam,เสนาร่วม,13.78594,100.54686,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+ari,อารีย์,13.77971,100.54462,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+sanam-pao,สนามเป้า,13.77263,100.54207,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+victory-monument,อนุสาวรีย์ชัยสมรภูมิ,13.76276,100.53705,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+phaya-thai,พญาไท,13.75682,100.53446,bts-sukhumvit-line|airport-rail-link,S|ARL,BTS สายสุขุมวิท|แอร์พอร์ต เรล ลิงก์,2,True
+ratchathewi,ราชเทวี,13.75188,100.53155,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+siam,สยาม,13.74562,100.53422,bts-sukhumvit-line|bts-silom-line,S|SL,BTS สายสุขุมวิท|BTS สายสีลม,2,True
+chit-lom,ชิดลม,13.7441,100.54307,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+phloen-chit,เพลินจิต,13.74307,100.54898,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+nana,นานา,13.74054,100.55543,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+asok,อโศก,13.73705,100.56035,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+phrom-phong,พร้อมพงษ์,13.73043,100.56971,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+thong-lo,ทองหล่อ,13.72424,100.57851,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+ekkamai,เอกมัย,13.71954,100.58511,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+phra-khanong,พระโขนง,13.71517,100.59124,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+on-nut,อ่อนนุช,13.70563,100.601,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+bang-chak,บางจาก,13.69676,100.60534,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+punnawithi,ปุณณวิถี,13.68928,100.609,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+udom-suk,อุดมสุข,13.67988,100.60947,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+bang-na,บางนา,13.66814,100.60466,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+bearing,แบริ่ง,13.66119,100.60181,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+samrong,สำโรง,13.64577,100.5962,bts-sukhumvit-line|mrt-yellow-line,S|YL,BTS สายสุขุมวิท|MRT สายสีเหลือง,2,True
+pu-chao,ปู่เจ้า,13.63728,100.59201,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+chang-erawan,ช้างเอราวัณ,13.62154,100.59015,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+royal-thai-naval-academy,โรงเรียนนายเรือ,13.60843,100.59494,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+pak-nam,ปากน้ำ,13.6021,100.59714,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+srinagarindra,ศรีนครินทร์,13.59202,100.60902,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+phraek-sa,แพรกษา,13.58422,100.60788,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+sai-luat,สายลวด,13.57786,100.60549,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+kheha,เคหะฯ,13.56771,100.60773,bts-sukhumvit-line,S,BTS สายสุขุมวิท,1,False
+national-stadium,สนามกีฬาแห่งชาติ,13.74651,100.52909,bts-silom-line,SL,BTS สายสีลม,1,False
+ratchadamri,ราชดำริ,13.73947,100.53945,bts-silom-line,SL,BTS สายสีลม,1,False
+sala-daeng,ศาลาแดง,13.72857,100.53434,bts-silom-line,SL,BTS สายสีลม,1,False
+chong-nonsi,ช่องนนทรี,13.7238,100.52933,bts-silom-line,SL,BTS สายสีลม,1,False
+saint-louis,เซนต์หลุยส์,13.72082,100.52669,bts-silom-line,SL,BTS สายสีลม,1,False
+surasak,สุรศักดิ์,13.71927,100.52146,bts-silom-line,SL,BTS สายสีลม,1,False
+saphan-taksin,สะพานตากสิน,13.71881,100.51422,bts-silom-line,SL,BTS สายสีลม,1,False
+krung-thon-buri,กรุงธนบุรี,13.72105,100.50322,bts-silom-line|gold-line,SL|G,BTS สายสีลม|สายสีทอง,2,True
+wongwian-yai,วงเวียนใหญ่,13.72218,100.49385,bts-silom-line,SL,BTS สายสีลม,1,False
+pho-nimit,โพธิ์นิมิตร,13.71925,100.48597,bts-silom-line,SL,BTS สายสีลม,1,False
+talat-phlu,ตลาดพลู,13.71641,100.47714,bts-silom-line,SL,BTS สายสีลม,1,False
+wutthakat,วุฒากาศ,13.71287,100.47016,bts-silom-line,SL,BTS สายสีลม,1,False
+bang-wa,บางหว้า,13.72062,100.45753,bts-silom-line|mrt-blue-line,SL|BL,BTS สายสีลม|MRT สายสีน้ำเงิน,2,True
+charoen-nakhon,เจริญนคร,13.72646,100.50907,gold-line,G,สายสีทอง,1,False
+khlong-san,คลองสาน,13.73033,100.50773,gold-line,G,สายสีทอง,1,False
+tha-phra,ท่าพระ,13.72965,100.47404,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+itsaraphap,อิสรภาพ,13.73836,100.4857,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+sanam-chai,สนามไชย,13.74433,100.49462,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+sam-yot,สามยอด,13.747,100.5023,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+wat-mangkon,วัดมังกร,13.74221,100.50991,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+hua-lamphong,หัวลำโพง,13.73754,100.51712,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+sam-yan,สามย่าน,13.73206,100.53012,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+si-lom,สีลม,13.7292,100.53707,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+lumphini,ลุมพินี,13.72561,100.54573,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+khlong-toei,คลองเตย,13.72215,100.55434,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+queen-sirikit-national-convention-centre,ศูนย์การประชุมแห่งชาติสิริกิติ์,13.72266,100.55993,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+sukhumvit,สุขุมวิท,13.73748,100.56152,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+phetchaburi,เพชรบุรี,13.74918,100.56348,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+phra-ram-9,พระราม 9,13.75782,100.56528,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+thailand-cultural-centre,ศูนย์วัฒนธรรมแห่งประเทศไทย,13.76617,100.57012,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+huai-khwang,ห้วยขวาง,13.77869,100.57357,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+sutthisan,สุทธิสาร,13.78949,100.57408,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+ratchadaphisek,รัชดาภิเษก,13.79897,100.57455,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+lat-phrao,ลาดพร้าว,13.80683,100.57416,mrt-blue-line|mrt-yellow-line,BL|YL,MRT สายสีน้ำเงิน|MRT สายสีเหลือง,2,True
+phahon-yothin,พหลโยธิน,13.81288,100.56146,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+chatuchak-park,สวนจตุจักร,13.80296,100.55328,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+kamphaeng-phet,กำแพงเพชร,13.79795,100.54788,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+bang-sue,บางซื่อ,13.80239,100.54104,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+tao-poon,เตาปูน,13.80614,100.53077,mrt-blue-line|mrt-purple-line,BL|PP,MRT สายสีน้ำเงิน|MRT สายสีม่วง,2,True
+bang-pho,บางโพ,13.80642,100.52102,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+bang-o,บางอ้อ,13.79899,100.50979,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+bang-phlat,บางพลัด,13.79241,100.50488,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+sirindhorn,สิรินธร,13.78387,100.49332,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+bang-yi-khan,บางยี่ขัน,13.7774,100.48525,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+bang-khun-non,บางขุนนนท์,13.76332,100.4733,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+fai-chai,ไฟฉาย,13.7558,100.46932,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+charan-13,จรัญฯ 13,13.74018,100.47071,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+bang-phai,บางไผ่,13.72462,100.46508,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+phetkasem-48,เพชรเกษม 48,13.71556,100.44545,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+phasi-charoen,ภาษีเจริญ,13.71292,100.43433,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+bang-khae,บางแค,13.71194,100.42233,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+lak-song,หลักสอง,13.71088,100.40949,mrt-blue-line,BL,MRT สายสีน้ำเงิน,1,False
+khlong-bang-phai,คลองบางไผ่,13.89243,100.40822,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+talad-bang-yai,ตลาดบางใหญ่,13.88101,100.40929,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+sam-yaek-bang-yai,สามแยกบางใหญ่,13.87467,100.41936,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+bang-phlu,บางพลู,13.87577,100.4338,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+bang-rak-yai,บางรักใหญ่,13.87661,100.44494,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+bang-rak-noi-tha-it,บางรักน้อยท่าอิฐ,13.87481,100.45597,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+sai-ma,ไทรม้า,13.87051,100.46669,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+phra-nang-klao-bridge,สะพานพระนั่งเกล้า,13.87029,100.48013,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+yaek-nonthaburi-1,แยกนนทบุรี 1,13.86596,100.49408,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+bang-krasor,บางกระสอ,13.86166,100.50465,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+nonthaburi-civic-center,ศูนย์ราชการนนทบุรี,13.85994,100.51558,mrt-purple-line|mrt-pink-line,PP|PK,MRT สายสีม่วง|MRT สายสีชมพู,2,True
+ministry-of-public-health,กระทรวงสาธารณสุข,13.84853,100.51472,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+yaek-tiwanon,แยกติวานนท์,13.83953,100.51497,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+wong-sawang,วงศ์สว่าง,13.82987,100.52649,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+bang-son,บางซ่อน,13.82009,100.53246,mrt-purple-line,PP,MRT สายสีม่วง,1,False
+khae-rai,แคราย,13.86264,100.52064,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+sanambin-nam,สนามบินน้ำ,13.8741,100.51631,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+samakkhi,สามัคคี,13.88926,100.51056,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+royal-irrigation-department,กรมชลประทาน,13.89854,100.50708,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+yaek-pak-kret,แยกปากเกร็ด,13.90615,100.5054,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+pak-kret-bypass,เลี่ยงเมืองปากเกร็ด,13.90648,100.51556,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+chaeng-watthana-pak-kret-28,แจ้งวัฒนะ-ปากเกร็ด 28,13.90414,100.52927,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+si-rat,ศรีรัช,13.90057,100.54001,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+muang-thong-thani,เมืองทองธานี,13.89747,100.54846,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+chaeng-watthana-14,แจ้งวัฒนะ 14,13.89328,100.56014,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+government-complex,ศูนย์ราชการเฉลิมพระเกียรติ,13.89075,100.56734,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+national-telecom,โทรคมนาคมแห่งชาติ,13.88756,100.57571,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+lak-si,หลักสี่,13.88518,100.58231,mrt-pink-line|srt-dark-red-line,PK|RD,MRT สายสีชมพู|รถไฟฟ้าสายสีแดงเข้ม,2,True
+rajabhat-phranakhon,ราชภัฏพระนคร,13.87993,100.58928,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+ram-inthra-3,รามอินทรา 3,13.87094,100.6026,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+lat-pla-khao,ลาดปลาเค้า,13.86278,100.6178,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+ram-inthra-km-4,รามอินทรา กม.4,13.8583,100.62612,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+maiyalap,มัยลาภ,13.855,100.63221,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+vacharaphol,วัชรพล,13.84925,100.64287,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+ram-inthra-km-6,รามอินทรา กม.6,13.84524,100.65023,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+khu-bon,คู้บอน,13.84061,100.65878,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+ram-inthra-km-9,รามอินทรา กม.9,13.83377,100.66756,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+outer-ring-road-ram-inthra,วงแหวนรามอินทรา,13.82444,100.67719,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+nopparat,นพรัตน์,13.81652,100.68564,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+bang-chan,บางชัน,13.8127,100.70293,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+setthabutbamphen,เศรษฐบุตรบำเพ็ญ,13.81268,100.71263,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+min-buri-market,ตลาดมีนบุรี,13.81249,100.72583,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+min-buri,มีนบุรี,13.8084,100.73267,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+impact-muang-thong-thani,อิมแพ็ค เมืองทองธานี,13.91044,100.54425,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+lake-muang-thong-thani,ทะเลสาบเมืองทองธานี,13.91838,100.54565,mrt-pink-line,PK,MRT สายสีชมพู,1,False
+phawana,ภาวนา,13.80017,100.58422,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+chok-chai-4,โชคชัย 4,13.79443,100.59447,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+lat-phrao-71,ลาดพร้าว 71,13.7871,100.60759,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+lat-phrao-83,ลาดพร้าว 83,13.78375,100.6136,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+mahatthai,มหาดไทย,13.77838,100.62319,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+lat-phrao-101,ลาดพร้าว 101,13.77468,100.6298,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+bang-kapi,บางกะปิ,13.7691,100.63976,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+yaek-lam-sali,แยกลำสาลี,13.76184,100.64555,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+si-kritha,ศรีกรีฑา,13.75043,100.64481,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+kalantan,กลันตัน,13.72534,100.6418,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+si-nut,ศรีนุช,13.71114,100.64416,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+srinagarindra-38,ศรีนครินทร์ 38,13.70111,100.64648,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+si-iam,ศรีเอี่ยม,13.66766,100.64508,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+si-la-salle,ศรีลาซาล,13.65496,100.64214,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+si-bearing,ศรีแบริ่ง,13.64347,100.63624,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+si-dan,ศรีด่าน,13.63312,100.6301,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+si-thepha,ศรีเทพา,13.62988,100.62268,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+thipphawan,ทิพวัล,13.63674,100.60992,mrt-yellow-line,YL,MRT สายสีเหลือง,1,False
+ratchaprarop,ราชปรารภ,13.75508,100.54219,airport-rail-link,ARL,แอร์พอร์ต เรล ลิงก์,1,False
+makkasan,มักกะสัน,13.75091,100.561,airport-rail-link,ARL,แอร์พอร์ต เรล ลิงก์,1,False
+ramkhamhaeng,รามคำแหง,13.743,100.60018,airport-rail-link,ARL,แอร์พอร์ต เรล ลิงก์,1,False
+hua-mak,หัวหมาก,13.73802,100.64522,airport-rail-link,ARL,แอร์พอร์ต เรล ลิงก์,1,False
+ban-thap-chang,บ้านทับช้าง,13.73289,100.69081,airport-rail-link,ARL,แอร์พอร์ต เรล ลิงก์,1,False
+lat-krabang,ลาดกระบัง,13.72768,100.74858,airport-rail-link,ARL,แอร์พอร์ต เรล ลิงก์,1,False
+suvarnabhumi,สุวรรณภูมิ,13.69457,100.75136,airport-rail-link,ARL,แอร์พอร์ต เรล ลิงก์,1,False
+krung-thep-aphiwat,กรุงเทพอภิวัฒน์,13.80399,100.54144,srt-dark-red-line,RD,รถไฟฟ้าสายสีแดงเข้ม,1,False
+chatuchak,จตุจักร,13.82662,100.54947,srt-dark-red-line,RD,รถไฟฟ้าสายสีแดงเข้ม,1,False
+wat-samian-nari,วัดเสมียนนารี,13.8416,100.5575,srt-dark-red-line,RD,รถไฟฟ้าสายสีแดงเข้ม,1,False
+bang-khen,บางเขน,13.84937,100.56167,srt-dark-red-line,RD,รถไฟฟ้าสายสีแดงเข้ม,1,False
+thung-song-hong,ทุ่งสองห้อง,13.86021,100.56753,srt-dark-red-line,RD,รถไฟฟ้าสายสีแดงเข้ม,1,False
+kan-kheha,การเคหะ,13.89866,100.58887,srt-dark-red-line,RD,รถไฟฟ้าสายสีแดงเข้ม,1,False
+don-mueang,ดอนเมือง,13.91469,100.59787,srt-dark-red-line,RD,รถไฟฟ้าสายสีแดงเข้ม,1,False
+lak-hok,หลักหก (ม.รังสิต),13.96573,100.6054,srt-dark-red-line,RD,รถไฟฟ้าสายสีแดงเข้ม,1,False
+rangsit,รังสิต,13.99054,100.60215,srt-dark-red-line,RD,รถไฟฟ้าสายสีแดงเข้ม,1,False

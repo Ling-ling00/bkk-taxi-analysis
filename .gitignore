@@ -1,0 +1,46 @@
+# ===================== CCTV + model data (large / private) =====================
+cctv_images/
+cctv_images.zip
+labels/
+cctv_info.csv
+
+# Model weights and YOLO training outputs
+*.pt
+*.pth
+*.onnx
+runs/
+image_models/weights/
+image_models/data/dataset/
+
+# ===================== Python =====================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ===================== Virtual environments / secrets =====================
+.venv/
+venv/
+env/
+.env
+
+# ===================== Jupyter =====================
+.ipynb_checkpoints/
+
+# ===================== Web scraping leftovers =====================
+*.log
+.cache/
+chromedriver*
+geckodriver*
+
+# ===================== OS / editors =====================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+
+2110531_2026s1_Project_Grad.pdf

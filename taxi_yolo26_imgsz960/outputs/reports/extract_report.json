@@ -1,0 +1,14 @@
+{
+  "zip": "/sessions/rcw-01723mwkm4xttvddvfoqhunq/mnt/Downloads/สำเนาของ cctv_images.zip",
+  "seconds": 142.7,
+  "timed_out": false,
+  "stats": {
+    "skipped": 58322,
+    "written": 2997
+  },
+  "cameras_in_zip": 100,
+  "images_in_zip": 61319,
+  "images_on_disk": 61319,
+  "incomplete_cameras": {},
+  "failed": []
+}

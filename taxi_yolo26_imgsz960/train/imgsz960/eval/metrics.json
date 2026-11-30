@@ -1,0 +1,26 @@
+{
+  "experiment": "imgsz960",
+  "imgsz": 960,
+  "weights": "C:\\Users\\phiso\\Downloads\\cctv_images_extract\\taxi_yolo26\\weights\\imgsz960\\best.pt",
+  "conf": 0.3683683683683684,
+  "val": {
+    "precision": 0.8105445512584986,
+    "recall": 0.86,
+    "mAP50": 0.8894624491050747,
+    "mAP50-95": 0.614810384263966
+  },
+  "test": {
+    "precision": 0.8858372205329897,
+    "recall": 0.832170726370843,
+    "mAP50": 0.9121861051036525,
+    "mAP50-95": 0.6419626976384644
+  },
+  "test_at_conf": {
+    "precision": 0.8385269121813032,
+    "recall": 0.8579710144927536,
+    "f1": 0.848137535816619,
+    "count_MAE_per_image": 0.17892644135188868,
+    "images": 503,
+    "gt_taxis": 345
+  }
+}

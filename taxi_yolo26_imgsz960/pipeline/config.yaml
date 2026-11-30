@@ -1,0 +1,45 @@
+# Taxi detection pipeline config. Relative paths are resolved against this file's folder.
+# Other experiments live in experiments/*.yaml: they start with `base: ../config.yaml` and
+# override only what changes. Each experiment writes to train/<experiment>/ and weights/<experiment>/.
+experiment: imgsz640
+paths:
+  zip: "../../../สำเนาของ cctv_images.zip"   # source archive; if missing, *cctv_images*.zip is searched in parent folders
+  images_dir: "../../cctv_images"              # extracted images: <images_dir>/<camera_id>/*.jpg
+  labels_dir: "../../label_file"               # Make Sense CSV exports: labels_<camera>_taxi_*.csv
+  work_dir: "../outputs"                       # dataset, reports, logs, predictions
+  train_dir: "../train"                        # training runs + evaluation, one folder per experiment
+  weights_dir: "../weights"                    # pretrained/ + best.pt/last.pt per experiment
+
+data:
+  class_names: [taxi]
+  image_size: [352, 288]        # expected (width, height) of CCTV frames
+  min_box_px: 4                 # boxes thinner/shorter than this after clipping are dropped
+  dup_iou: 0.80                 # same-image boxes overlapping more than this are duplicates (data max for real overlaps: 0.33)
+  blank_std_threshold: 6.0      # grayscale std below this = blank / no-signal frame
+  blank_unique_threshold: 12    # or fewer than this many distinct gray levels
+  use_negatives: true           # unlabeled frames of labeled cameras become background images
+  negative_ratio: 1.0           # max background images per positive image in TRAIN (null = keep all)
+  split: {train: 0.70, val: 0.15, test: 0.15}   # split by (camera, date) to avoid temporal leakage
+  seed: 42
+
+train:
+  model: yolo26s.pt             # COCO-pretrained, downloaded automatically by ultralytics
+  epochs: 100
+  imgsz: 640                    # frames are 352x288; upscaling helps small/far taxis
+  batch: 16
+  patience: 20
+  device: null                  # null = auto (GPU if available), e.g. 0 or "cpu"
+  workers: 4
+  cache: false
+  extra: {}                     # any other ultralytics train() argument, e.g. {lr0: 0.005, mosaic: 1.0}
+
+evaluate:
+  iou: 0.7
+  conf_fallback: 0.25           # used if the F1-optimal threshold cannot be computed
+
+predict:
+  conf: null                    # null = use F1-optimal threshold from 04_evaluate (else conf_fallback)
+  iou: 0.7
+  imgsz: null                   # null = same as train.imgsz
+  batch: 32
+  samples_per_camera: 12        # annotated preview images saved per camera

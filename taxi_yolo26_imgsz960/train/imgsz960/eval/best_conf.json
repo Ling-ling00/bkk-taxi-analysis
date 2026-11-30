@@ -1,0 +1,5 @@
+{
+  "conf": 0.3683683683683684,
+  "val_f1": 0.836058561698938,
+  "weights": "C:\\Users\\phiso\\Downloads\\cctv_images_extract\\taxi_yolo26\\weights\\imgsz960\\best.pt"
+}

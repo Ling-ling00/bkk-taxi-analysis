@@ -1,0 +1,4 @@
+names:
+  0: taxi
+train: C:\Users\phiso\Downloads\cctv_images_extract\taxi_pipeline\work\dataset\images\train
+val: C:\Users\phiso\Downloads\cctv_images_extract\taxi_pipeline\work\experiments\imgsz960\eval\test_cam_251.txt

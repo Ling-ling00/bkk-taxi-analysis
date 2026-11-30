@@ -1,0 +1,24 @@
+{
+  "experiment": "imgsz960",
+  "best": "C:\\Users\\phiso\\Downloads\\cctv_images_extract\\taxi_yolo26\\weights\\imgsz960\\best.pt",
+  "run_dir": "C:\\Users\\phiso\\Downloads\\cctv_images_extract\\taxi_yolo26\\train\\imgsz960",
+  "train_config": {
+    "model": "yolo26s.pt",
+    "epochs": 100,
+    "imgsz": 960,
+    "batch": 16,
+    "patience": 20,
+    "device": null,
+    "workers": 4,
+    "cache": false,
+    "extra": {}
+  },
+  "minutes": 47.2,
+  "best_epoch": 70,
+  "best_val": {
+    "metrics/precision(B)": 0.80766,
+    "metrics/recall(B)": 0.85714,
+    "metrics/mAP50(B)": 0.88934,
+    "metrics/mAP50-95(B)": 0.61529
+  }
+}

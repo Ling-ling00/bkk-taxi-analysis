@@ -1,0 +1,36 @@
+{
+  "images_total": 2823,
+  "positive_images": 1521,
+  "background_images": 1302,
+  "boxes_total": 2588,
+  "split_images": {
+    "train": 1817,
+    "val": 503,
+    "test": 503
+  },
+  "split_boxes": {
+    "test": 345,
+    "train": 1893,
+    "val": 350
+  },
+  "removed": {
+    "blank_frame": 35,
+    "duplicate_box": 2,
+    "negative_subsampled_train": 820
+  },
+  "box_fixes": {
+    "duplicate_box": 2
+  },
+  "box_sqrt_area_quantiles_px": {
+    "0.05": 13.0,
+    "0.25": 20.4,
+    "0.5": 30.4,
+    "0.75": 45.2,
+    "0.95": 72.9
+  },
+  "small_boxes_lt16px": 321,
+  "image_qc": {
+    "ok": 3643,
+    "blank_frame": 35
+  }
+}

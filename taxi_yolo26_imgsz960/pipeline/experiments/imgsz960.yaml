@@ -1,0 +1,6 @@
+# Same as config.yaml but trained/evaluated/predicted at 960 px (helps small, far-away taxis).
+base: ../config.yaml
+experiment: imgsz960
+train:
+  imgsz: 960
+  batch: 16          # RTX 3080 12 GB; lower to 8 if CUDA runs out of memory

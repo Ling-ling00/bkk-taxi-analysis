@@ -1,0 +1,13 @@
+﻿term,coef,rate_ratio,rr_ci_low,rr_ci_high,p,n_frames,n_cameras
+Intercept,-0.68526,0.50396,0.43129,0.58888,0.0,57172,94
+"C(session, Treatment('morning'))[T.afternoon]",0.19721,1.218,1.14115,1.30002,0.0,57172,94
+"C(session, Treatment('morning'))[T.evening]",-0.38255,0.68212,0.61954,0.75103,0.0,57172,94
+"C(day_type, Treatment('weekday'))[T.weekend]",-0.02335,0.97692,0.91636,1.04148,0.47445,57172,94
+"C(session, Treatment('morning'))[T.afternoon]:C(day_type, Treatment('weekday'))[T.weekend]",-0.01097,0.98909,0.91707,1.06678,0.77622,57172,94
+"C(session, Treatment('morning'))[T.evening]:C(day_type, Treatment('weekday'))[T.weekend]",0.00334,1.00335,0.91869,1.09581,0.94078,57172,94
+log_dist_station,-0.22435,0.79903,0.6758,0.94473,0.00866,57172,94
+station_interchange,0.026,1.02634,0.92177,1.14277,0.63535,57172,94
+n_bus_stop_500m,-0.00528,0.99473,0.87372,1.1325,0.93637,57172,94
+n_win_500m,0.10668,1.11258,0.9109,1.35892,0.29583,57172,94
+n_mall_1000m,0.06345,1.06551,0.94913,1.19616,0.28227,57172,94
+n_food_500m,-0.04516,0.95585,0.83451,1.09483,0.51443,57172,94

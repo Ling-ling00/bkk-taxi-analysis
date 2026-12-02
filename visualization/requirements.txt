@@ -1,0 +1,5 @@
+streamlit>=1.50
+pydeck>=0.9
+altair>=5
+pandas
+numpy

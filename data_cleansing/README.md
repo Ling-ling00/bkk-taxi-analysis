@@ -10,7 +10,8 @@ data/raw/      ──►  data_cleansing/  ──►  data/interim/
 ## How to run
 ```
 cd data_cleansing
-python run_all.py          # clean everything
+python run_all.py          # clean the scraped data
+python clean_taxi_pred.py  # clean the YOLO taxi counts (needs cctv_images/ the first time)
 python clean_osm.py        # or one source at a time
 ```
 Output folders are created automatically. CSVs are saved as `utf-8-sig` so Thai text opens correctly in Excel.
@@ -23,6 +24,7 @@ Output folders are created automatically. CSVs are saved as `utf-8-sig` so Thai 
 | `clean_bma_win.py` | `bma_win/bma_win_raw.csv` | `bma_win/bma_win_clean.csv` |
 | `clean_metro_map.py` | `metro_map/metro_stations_raw.csv`, `metro_lines_raw.csv` | `metro_map/metro_stations_clean.csv`, `metro_lines_clean.csv` |
 | `clean_osm.py` | `osm/osm_malls_raw.csv`, `osm_restaurants_raw.csv`, `osm_bus_stops_raw.csv`, `osm_bus_routes_raw.csv` | `osm/malls_clean.csv`, `restaurants_clean.csv`, `bus_stops_clean.csv`, `bus_routes_clean.csv` |
+| `clean_taxi_pred.py` | `taxi_pred/all_predictions.csv` + the images in `cctv_images/` | `taxi_pred/taxi_counts_clean.csv`, `taxi_pred/image_qc.csv` |
 | `clean_utils.py` | — | shared helpers: paths, Bangkok bounding box, distance-based duplicate removal, row-count logging, save |
 | `run_all.py` | — | runs all of the above |
 
@@ -40,6 +42,7 @@ All cleaned point datasets use the same coordinate column names: **`lat`, `lon`*
 | OSM restaurants | 8,014 | 7,974 | 379 | 9 |
 | OSM bus stops | 3,657 | 3,620 | 94 | 9 |
 | OSM bus routes | 558 | 557 | 65 | 9 |
+| YOLO taxi counts (per image) | 29,497 boxes | 57,172 frames (94 cameras) | 10 | 6 |
 
 ---
 
@@ -147,6 +150,25 @@ All cleaned point datasets use the same coordinate column names: **`lat`, `lon`*
 - Dropped 1 placeholder route named "Bus line XY: from => to" (editor template text that was never filled in). 558 → 557.
 - One row per OSM relation. Most bus lines have **2 relations** (one per direction), so count unique `ref` for the number of lines.
 - **Dropped columns:** `osm_version`, `osm_timestamp` (100% empty), ~45 `tag:*` columns, `source`, `scraped_at`.
+
+### YOLO taxi predictions — `taxi_counts_clean.csv`
+**One row per usable CCTV image:** `camera_id, timestamp, taxi_count, has_taxi, mean_conf, image_name`
+
+`all_predictions.csv` has **one row per detected taxi box**, so an image with **0 taxis does not appear in it**, and neither does a **blank / no-signal frame**. These two must be treated differently: 0 taxis is a real observation (keep it, count = 0), a blank frame is no observation (drop it). So the script lists every image in `cctv_images/` and checks each one for blank frames:
+
+| Step | Frames |
+|---|---|
+| every image of the 94 predicted cameras | 57,641 |
+| unreadable images | -0 |
+| blank / no-signal frames | -469 |
+| missing timestamp / duplicate camera + time | -0 |
+| **clean** | **57,172** |
+
+- **Blank check = the YOLO pipeline's own rule** (`taxi_yolo26_imgsz960/pipeline/infer.py`): grayscale std < 6.0 or fewer than 12 gray levels (thresholds from its `config.yaml`). So frames match the pipeline's `summary_per_camera.csv` exactly (checked: cameras 32, 36, 68, 70 have identical frame, taxi-frame and taxi totals), and all 29,497 boxes are matched to an image.
+- `taxi_count` = number of boxes in the image (0 if none); `has_taxi` = `taxi_count > 0`; `mean_conf` = average box confidence (empty if 0 taxis).
+- **`image_qc.csv` is a cache** of the image check (status of every image). Reading ~60,000 images takes ~15 min, so it is done once; delete the file to redo it. Teammates without the images can still run the script as long as this file is present. `--max-seconds N` stops the check early and the next run continues where it stopped.
+- **Only 94 cameras:** the 6 hand-labelled training cameras (11, 18, 26, 251, 619, 1408) were not predicted. When `05_predict.py --include-labeled` is rerun and the new `all_predictions.csv` is copied in, the script reads only the new cameras' images and adds them.
+- `summary_per_camera.csv` is optional: if it is in `data/raw/taxi_pred/`, the script compares its result with it.
 
 ---
 

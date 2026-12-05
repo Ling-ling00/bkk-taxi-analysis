@@ -4,7 +4,7 @@ cctv_images.zip
 labels/
 
 # Model weights and YOLO training outputs
-*.pt
+
 *.pth
 *.onnx
 runs/

@@ -1,0 +1,17 @@
+# Every step of the pipeline (python run_pipeline.py)
+# 01 web scraping
+requests
+# 03-06 cleaning, features, merging, analysis
+pandas
+numpy
+pillow
+scipy
+statsmodels
+matplotlib
+# 07 dashboard
+streamlit>=1.50
+pydeck>=0.9
+altair>=5
+# 02 YOLO detection (only for: python run_pipeline.py --yolo)
+# ultralytics>=8.4.0
+# pyyaml

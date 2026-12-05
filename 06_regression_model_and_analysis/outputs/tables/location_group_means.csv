@@ -1,0 +1,18 @@
+﻿feature,group,n_cameras,mean,median
+dist_station_m,500 m - 1 km,24,0.5448,0.463
+dist_station_m,< 500 m,37,0.6811,0.5198
+dist_station_m,> 1 km,39,0.3711,0.2406
+nearest_station_is_interchange,interchange,10,0.4965,0.4488
+nearest_station_is_interchange,single line,90,0.5309,0.4067
+n_mall_1000m,0,28,0.384,0.2976
+n_mall_1000m,1-3,43,0.5659,0.4072
+n_mall_1000m,4+,29,0.6091,0.515
+n_food_500m,0-10,36,0.4175,0.2976
+n_food_500m,11-40,35,0.5927,0.4267
+n_food_500m,41+,29,0.5854,0.515
+n_bus_stop_500m,0-5,25,0.4618,0.4056
+n_bus_stop_500m,13+,25,0.485,0.4046
+n_bus_stop_500m,6-12,50,0.5816,0.463
+n_win_500m,0-8,27,0.4327,0.2918
+n_win_500m,19+,23,0.7064,0.5644
+n_win_500m,9-18,50,0.4964,0.4289
